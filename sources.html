@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f9fc">
+<title>Map data and coverage · GIFT City</title>
+<link rel="icon" href="./assets/mark.svg">
+<style>
+@font-face{font-family:Manrope;src:url(./assets/manrope.woff2) format("woff2");font-style:normal;font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#f6f9fc;color:#35475d;font:500 16px/1.7 Manrope,sans-serif}main{margin:auto;max-width:820px;padding:32px 24px 60px}header{display:flex;align-items:center;gap:10px;color:#182841;font-size:20px;font-weight:800}header a{margin-left:auto;font-size:14px}a{color:#075ec8;text-underline-offset:3px}h1,h2{color:#11243d;letter-spacing:-.033em;line-height:1.15}h1{font-size:clamp(32px,5vw,48px);margin:40px 0 16px}h2{font-size:23px;margin:36px 0 12px}p{margin:12px 0}article{background:#fff;margin:24px 0;border-radius:18px;padding:12px 22px;border:1px solid #dae4ee}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px}th,td{padding:10px 0;border-bottom:1px solid #e7eef4}tfoot th{border:none;color:#123865}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}small{display:block;font-size:14px;color:#475c72;margin:8px 0}code{overflow-wrap:anywhere}footer{margin-top:32px;border-top:1px solid #d8e4f0;padding-top:22px;font-size:14px}li{padding:5px 0}
+</style>
+</head>
+<body>
+<main>
+<header><img src="./assets/mark.svg" alt="" width="36" height="36">GIFT City<a href="./index.html">Back to 3D map</a></header>
+<h1>Map data and coverage</h1>
+<p>This independent model of GIFT City, Gandhinagar, combines public map data, satellite-derived footprints and published plot plans. It shows a snapshot assembled in December 2026. The city is still changing and some buildings or roads may be missing, duplicated or out of date.</p>
+<article>
+<table>
+<thead><tr><th scope="col">Source of building outline</th><th scope="col">Models</th></tr></thead>
+<tbody>
+<tr><td>OpenStreetMap</td><td>61</td></tr>
+<tr><td>Google Open Buildings via Overture</td><td>358</td></tr>
+<tr><td>Microsoft footprints via Overture</td><td>144</td></tr>
+<tr><td>Estimated from plot plans</td><td>52</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Inside or crossing the district boundary</th><th>615</th></tr></tfoot>
+</table>
+<small>The count includes 43 illustrative construction models. Turn off “Construction models” in Layers to hide them.</small>
+</article>
+<h2>Reading the model</h2>
+<p>The <a href="https://www.openstreetmap.org/way/544499329">mapped district boundary</a> determines the counts above. Small sheds, separate roofs and station structures may count as individual models. Additional structures beyond the boundary give context to the surrounding area.</p>
+<p>The district contains segments from 231 distinct OpenStreetMap road and path records. One street may span several records. Some roads lack names and some labels come from plans. Select a road or building to see its source. Entrances, access rights, street widths and walkable routes require local confirmation.</p>
+<p>Most heights, façades, roofing, landscaping, street furniture and vehicles are illustrative. The train follows a simulated trip from GIFT City to PDPU and GNLU across the Sabarmati. Station entrances and service times are outside this model’s scope. Use official maps and signage for travel.</p>
+<h2>How to read the architecture</h2>
+<p>Look for the open arch at <a href="./index.html#place=922160530">SBI</a>, the angled ribs at <a href="./index.html#place=922160529">Prestige Fintech</a> and the terraces at <a href="./index.html#place=p12B">IFSCA</a>. These models use original geometry informed by photographs, building plans and plot records. The images include architectural proposals as well as photographs of completed buildings. Changes during construction can affect the match.</p>
+<p>“Height” indicates a published figure. “Model height” indicates an estimate. Upper-floor proportions, cladding, equipment and entry locations are approximations. A small satellite outline in front of Queen’s is shown as a canopy. Plot-based locations and construction stages need confirmation on site.</p>
+<h2>Local references</h2>
+<ul>
+<li>GIFT City’s <a href="https://giftgujarat.in/occupancy-details">building directory</a>, <a href="https://api.giftgujarat.in/public/Tenders/Final%20Filing%20RFP%2046K%20and%2046L.pdf#page=76">general location plan</a> and <a href="https://api.giftgujarat.in/public/Tenders/EOI%20-%20Retail%20cum%20Entertainment%20Development.pdf#page=29">development plan</a> informed project names, plots and estimates. A plot can contain multiple structures.</li>
+<li>Building photographs from GIFT City’s directory informed the profiles of <a href="https://giftgujarat.in/occupancy-details/68aff9a4426e463854a5455f">SBI</a>, <a href="https://giftgujarat.in/occupancy-details/68affd76426e463854a54575">LIC</a>, <a href="https://giftgujarat.in/occupancy-details/68b007d7426e463854a54598">Prestige</a> and other occupied plots.</li>
+<li><a href="https://www.hifab.in/projects/ifsca-headquarters/">HIFAB</a> gives a height of 115 m and 26 storeys for IFSCA Headquarters.</li>
+<li>Typical floor layouts for <a href="https://www.ilfsurbaninfra.in/floorplans.html">GIFT One</a> and <a href="https://www.ilfsurbaninfra.in/floorplans2.html">GIFT Two</a> informed the proportions of the office floors.</li>
+<li>IL&amp;FS Urban Infrastructure lists the 122 m heights for <a href="https://www.ilfsurbaninfra.in/g1intro.html">GIFT One</a> and <a href="https://www.ilfsurbaninfra.in/g2intro.html">GIFT Two</a>.</li>
+<li><a href="https://www.qub.ac.uk/directorates/InformationServices/TheLibrary/Locations/GIFTCityLibrary/">Queen’s University Belfast</a> identifies its GIFT City campus in Block 15 C3. The map estimates its position within the block. The <a href="https://www.qub.ac.uk/Filestore/gift-city-prospectus.pdf">campus prospectus</a> provides a visual reference.</li>
+<li><a href="https://www.gujaratmetrorail.com/project-overview2/">Gujarat Metro Rail Corporation</a> provides the project overview for the metro branch.</li>
+</ul>
+<h2>Data credits and reuse</h2>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Building data from <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a>, release 2026-12-16.0, includes <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft Global ML Building Footprints</a> under ODbL and <a href="https://sites.research.google/open-buildings/">Google Open Buildings</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Footprints were filtered, simplified, combined, reprojected and assigned model heights and styles.</p>
+<p><a href="./assets/city.json" download="city.json">Download the map database (JSON)</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>. The data includes the boundary, buildings, road lines, land and water areas, places and the metro path.</p>
+<p>Coordinates use metres east and south of 23.163° N, 72.684° E. For each point <code>[x,z]</code>, latitude is <code>23.163 − z/110750</code> and longitude is <code>72.684 + x/102390</code>. Building fields include the outline <code>p</code>, height <code>h</code> in metres, source <code>src</code> and optional construction flag <code>work</code>. The flag <code>city</code> marks features that intersect the district.</p>
+<footer><a href="./assets/licenses.txt">Font and software licences</a> · <a href="./index.html">Explore GIFT City</a></footer>
+</main>
+</body>
+</html>

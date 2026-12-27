@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e2f1fa">
+<title>GIFT City · 3D Explorer</title>
+<meta name="description" content="Explore GIFT City, Gandhinagar in 3D. Visit the towers, walk the streets and follow the metro across the Sabarmati.">
+<link rel="icon" href="./assets/mark.svg">
+<link rel="preload" as="font" href="./assets/manrope.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<main aria-label="Interactive 3D map of GIFT City">
+ <canvas id="map" aria-label="GIFT City. Drag to move, right-drag to orbit and scroll to zoom."></canvas>
+ <div id="labels"><span hidden id="roadTarget"></span></div>
+ <div id="top">
+  <button id="brand" aria-label="GIFT City home view" title="Reset view" class="surface">
+   <img width="38" height="38" src="./assets/mark.svg" alt="">
+   <span><strong>GIFT City</strong><small>Gandhinagar, India</small></span>
+  </button>
+  <div id="find">
+   <form id="searchBox" class="surface" role="search"><span data-icon="search"></span><input type="search" id="search" placeholder="Search places and streets" aria-label="Search places and streets" autocomplete="off" spellcheck="false"><kbd>/</kbd><button type="button" aria-label="Clear search" id="clear" data-icon="x" hidden></button></form>
+   <div id="results" class="surface panel" hidden></div>
+  </div>
+ </div>
+ <div id="tools">
+  <button class="surface mainButton" id="layers" aria-haspopup="true" aria-expanded="false" title="Map layers" aria-label="Layers"><span data-icon="layers"></span><span>Layers</span></button>
+  <button class="surface square" id="night" data-icon="moon" aria-label="Switch to night" title="Switch to night"></button>
+  <button class="surface square" id="info" data-icon="info" title="Map guide and sources" aria-label="Map guide and sources"></button>
+ </div>
+ <aside class="panel surface" id="layersPanel" hidden>
+  <div class="titleRow"><h2>Map layers</h2><button id="closeLayers" class="close" aria-label="Close layers" data-icon="x"></button></div>
+  <div id="checks"></div>
+ </aside>
+ <aside class="panel surface" id="detail" hidden></aside>
+ <div id="nav">
+  <button class="surface square" id="compass" title="Face north" aria-label="Face north"><span id="dial"><b>N</b><svg width="19" height="29" viewBox="0 0 20 30"><path d="M10 0L17 16 10 13 3 16Z" fill="#fa473f"/><path d="M10 30L3 16 10 13 17 16Z" fill="#415069"/></svg></span></button>
+  <div class="surface zoom"><button id="plus" data-icon="plus" aria-label="Zoom in" title="Zoom in"></button><button id="minus" data-icon="minus" aria-label="Zoom out" title="Zoom out"></button></div>
+  <button class="surface square" id="flat" aria-label="Top-down map" title="Top-down map">2D</button>
+  <button class="surface square" id="full" aria-label="Fullscreen" data-icon="full" title="Fullscreen"></button>
+ </div>
+ <div id="overview">
+  <button id="inset" title="Jump to a location" class="surface" aria-label="Overview map. Click to move or press Enter to show the whole city."><canvas width="372" height="244" id="mini"></canvas><span id="insetIcon" data-icon="expand"></span></button>
+  <div id="scale"><span id="scaleLine"></span><span id="scaleText"></span></div>
+ </div>
+ <div id="bottom">
+  <div id="modePanel" class="surface panel" hidden></div>
+  <nav aria-label="View mode" class="surface" id="modes">
+   <button data-mode="explore" aria-pressed="true"><span data-icon="cube"></span>Explore</button>
+   <button data-mode="walk" aria-pressed="false"><span data-icon="walk"></span>Walk</button>
+   <button data-mode="metro" aria-pressed="false"><span data-icon="metro"></span>Metro</button>
+   <button data-mode="fly" aria-pressed="false"><span data-icon="plane"></span>Flyover</button>
+  </nav>
+ </div>
+ <div id="pad" hidden><span></span><button data-go="w" aria-label="Move forward" data-icon="up"></button><span></span><button data-go="a" aria-label="Step left" data-icon="left"></button><button data-go="s" aria-label="Move backward" data-icon="down"></button><button data-go="d" aria-label="Step right" data-icon="right"></button></div>
+ <div id="credits"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a><span> · </span><a href="./sources.html" target="_blank" rel="noopener">Overture Maps &amp; sources</a></div>
+ <dialog id="guide">
+  <div class="titleRow"><h2>Explore GIFT City</h2><button class="close" id="closeInfo" data-icon="x" aria-label="Close guide"></button></div>
+  <div class="guideRows">
+  <p><span data-icon="cube"></span><span><strong>Explore</strong>Drag to pan. Right-drag or Shift-drag to orbit. Scroll to zoom. On touch, pinch to zoom, twist to rotate and slide two fingers vertically to tilt.</span></p>
+  <p><span data-icon="walk"></span><span><strong>Walk</strong>Choose a building and select Walk here. Drag to look around and move with the on-screen controls, WASD or arrow keys.</span></p>
+  <p><span data-icon="metro"></span><span><strong>Metro &amp; flyover</strong>Follow a simulated train between GIFT City, PDPU and GNLU, or watch a guided flight over the district.</span></p>
+  </div>
+  <p class="about" id="coverage"></p>
+  <p class="about">This independent model combines map data and plot plans. Some structures may be missing or outdated. Most heights, façades and landscaping are estimates. The model does not show live transit or public access rights.</p>
+  <a id="sources" target="_blank" rel="noopener" href="./sources.html">Map data, credits and limitations</a>
+ </dialog>
+ <div id="loader"><img src="./assets/mark.svg" alt="" width="60" height="60"><strong>GIFT City</strong><span id="progress" role="status">Loading the 3D map…</span><div></div></div>
+</main>
+</body>
+</html>
